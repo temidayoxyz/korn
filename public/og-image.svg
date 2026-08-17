@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#F5EFE3"/>
+  <rect x="0" y="0" width="1200" height="12" fill="#3A2A1C"/>
+
+  <circle cx="180" cy="330" r="95" fill="#A3542C"/>
+  <path d="M110 370 C110 320, 140 280, 180 280 C220 280, 250 320, 250 370 C250 385, 230 395, 180 395 C130 395, 110 385, 110 370Z" fill="#F5EFE3"/>
+  <path d="M135 370 C135 355, 150 345, 180 345 C210 345, 225 355, 225 370" stroke="#A3542C" stroke-width="2" fill="none"/>
+
+  <text x="330" y="300" font-family="Georgia, serif" font-size="110" fill="#2C2015">Korn</text>
+  <text x="334" y="370" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" fill="#C88A2E" letter-spacing="10">ARTISAN BAKERY — COPENHAGEN</text>
+
+  <text x="330" y="480" font-family="Georgia, serif" font-style="italic" font-size="32" fill="#5C5042">Baked overnight, gone by noon.</text>
+  <text x="330" y="525" font-family="'Courier New', monospace" font-size="14" fill="#98896F" letter-spacing="3">SOURDOUGH · RYE · PASTRY — JÆGERSBORGADE 12</text>
+</svg>
