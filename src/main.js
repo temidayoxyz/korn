@@ -93,7 +93,7 @@ export function renderFooter() {
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="footer-copy">© 2026 Korn Bageri ApS · København</span>
+      <span class="footer-copy">© 2026 Korn Bageri ApS, København</span>
       <a class="gh-link" href="https://github.com/temidayoxyz/korn" target="_blank" rel="noopener noreferrer" aria-label="Korn on GitHub">
         ${GH_ICON} temidayoxyz/korn
       </a>
